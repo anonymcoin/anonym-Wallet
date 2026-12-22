@@ -10,7 +10,13 @@ Carteira Android leve (lightweight) em **Go + Kotlin** para a BlockDAG do
 saldo em COIN + estimativa em BRL, enviar/receber (QR Code), histórico e
 conectividade **Direta / Tor / I2P / DVPN** com fail-closed.
 
-> ⚠️ **Pré-lançamento, não auditado. Não use com dinheiro real ainda.**
+> ℹ️ **Pré-lançamento, ainda não auditado.** As moedas ficam na
+> blockchain, não dentro do app: a Anonym Wallet é a chave para gastar
+> (como num banco descentralizado, você é o seu próprio banco). Se o
+> app der defeito, a mesma seed de 25 palavras abre a carteira na
+> linha de comando (`anonymcoin-wallet-cli`) e as moedas continuam lá.
+> O cuidado é o de sempre: **guarde a seed** — sem ela, ninguém
+> recupera o acesso — e teste primeiro com valores pequenos.
 > Ainda **não existe nó remoto público** do Anonymcoin: cada usuário
 > conecta a carteira ao **seu próprio nó** (local ou remoto), como
 > explicado abaixo. Nenhum servidor foi inventado ou embutido no app.
@@ -233,7 +239,13 @@ Lightweight Android wallet in **Go + Kotlin** for the **Anonymcoin
 send/receive with QR, history, and Direct/Tor/I2P/DVPN connectivity,
 fail-closed. No mining, no full node, no stored blockchain.
 
-> ⚠️ **Pre-launch, unaudited — do not use with real money yet.**
+> ℹ️ **Pre-launch, not yet audited.** Coins live on the blockchain,
+> not inside the app: Anonym Wallet is the key to spend them (a
+> decentralized bank — you are your own bank). If the app breaks, the
+> same 25-word seed opens the wallet in the command-line wallet
+> (`anonymcoin-wallet-cli`) and the coins are still there. Just
+> **keep your seed safe** — without it, nobody can recover access —
+> and test with small amounts first.
 > There is **no public remote node** yet: connect the wallet to
 > **your own node**, local or remote, as described below.
 
